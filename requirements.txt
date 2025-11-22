@@ -1,0 +1,63 @@
+# --- LLM / Core AI ---
+ai21
+anthropic
+openai
+tiktoken
+
+# --- LangChain Ecosystem ---
+langchain
+langchain-community
+langchain-core
+langchain-experimental
+langchain-openai
+langgraph
+langsmith
+
+# --- RAG Stack ---
+faiss-cpu
+llama-index
+pinecone-client
+pinecone-plugin-interface
+pypdf
+python-dotenv
+sentence-transformers
+unstructured
+unstructured[pdf]
+
+# --- Agents / Autonomous Systems ---
+autogen-agentchat
+crewai
+
+# --- Search / Tools ---
+duckduckgo-search
+google-api-python-client
+serpapi
+
+# --- Backend Frameworks ---
+fastapi
+flask
+uvicorn
+
+# --- UI Frameworks ---
+gradio
+streamlit
+
+# --- Utilities ---
+aiohttp
+asyncio
+numpy
+pandas
+pydantic
+python-multipart
+requests
+tenacity
+
+# --- Dev Tools ---
+black
+isort
+jupyterlab
+pytest
+
+# --- Optional Tooling ---
+pyngrok
+redis
